@@ -3,7 +3,7 @@
 import html, os, re, subprocess, sys, tempfile
 from html.parser import HTMLParser
 
-BASE = "eaab37c"  # commit holding the legal text baseline
+BASE = "268190e"  # commit holding the legal text baseline
 BASELINES = {"privacy-policy.html": "privacy-policy.html", "terms.html": "terms.html"}
 BANNED = ["we collect nothing", "collect no data", "no ads", "ad-free", "no tracking", "$",
           "per month", "/month", "subscription", "premium", "ai-powered", "iphone", "ios",
